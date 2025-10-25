@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Escuela Online — Horarios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Mi Escuela Online</h1>
+  </header>
+
+  <main>
+    <!-- LOGIN -->
+    <section id="login-section" class="card center">
+      <h2>Iniciar sesión</h2>
+      <input id="username" placeholder="Usuario" />
+      <input id="password" type="password" placeholder="Contraseña" />
+      <div class="row">
+        <button id="login-btn" class="btn">Entrar</button>
+      </div>
+      <p class="muted">Si olvido sus credenciales comuniquese con su superior inmediato</p>
+    </section>
+
+    <!-- DIRECTOR -->
+    <section id="director-section" class="card hidden">
+      <div class="top-row">
+        <h2>Panel Director — <span id="director-name">Director</span></h2>
+        <div>
+          <button id="logout-director" class="btn ghost">Cerrar sesión</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="btn-matutino" class="btn">Modificar Horario Matutino</button>
+        <button id="btn-vespertino" class="btn">Modificar Horario Vespertino</button>
+      </div>
+
+      <div id="grados-container" class="grados"></div>
+
+      <div id="editor-container" class="editor hidden">
+        <h3 id="editor-title"></h3>
+        <div id="grid-container"></div>
+        <div class="row">
+          <button id="save-schedule" class="btn green">Guardar horario</button>
+          <button id="back-grados" class="btn ghost">Volver</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COORDINADOR -->
+    <section id="coordinador-section" class="card hidden">
+      <div class="top-row">
+        <h2>Panel Coordinador</h2>
+        <div>
+          <button id="logout-coordinador" class="btn ghost">Cerrar sesión</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="coord-matutino" class="btn">Ver Matutino</button>
+        <button id="coord-vespertino" class="btn">Ver Vespertino</button>
+      </div>
+
+      <div id="coord-grados" class="grados"></div>
+      <div id="coord-view" class="editor hidden"></div>
+    </section>
+
+    <!-- MAESTRO -->
+    <section id="maestro-section" class="card hidden">
+      <div class="top-row">
+        <h2>Panel Maestro — <span id="maestro-name"></span></h2>
+        <div>
+          <button id="logout-maestro" class="btn ghost">Cerrar sesión</button>
+        </div>
+      </div>
+
+      <div id="mi-horario" class="editor"></div>
+    </section>
+
+  </main>
+
+  <footer class="muted center">
+    <small>Hecho con ❤️ </small>
+  </footer>
+
+  <!-- Firebase SDK -->
+  <script type="module" src="script.js"></script>
+</body>
+
+
+</html>
